@@ -59,5 +59,93 @@ Deep Azure -	#405884	rgb(64, 88, 132)	hsl(219, 35%, 38%)
 ===========*/
 
 body {
-	background-color: rgba(163, 166, 172, .6)
+	background-color: rgba(163, 166, 172, .6);
 }
+
+header {
+	background-color: #A3A6AC;
+	width: 100%;
+	height: 10vw;
+	text-align: center;
+	font-size: 10vw;
+}
+
+main {
+	display: inline-block;
+	width: 80vh;
+	background-color: white;
+	margin: 3vh;
+	margin-left: 12vw;
+	padding: 2vh;
+	border-radius: 2vh;
+}
+
+h2 {
+	font-size: 3vh;
+	margin: 2vh;
+	margin-left: 0vh;
+}
+
+h3 {
+	margin-top: 2vh;
+	margin-bottom: 2vh;
+	font-size: 2vh;
+}
+
+i {
+	font-style: italic;
+}
+
+ul {
+	margin-left: 6vh;
+}
+
+.demoImage {
+	width: 70vh;
+	margin-left: 5vh;
+	border-radius: 2vh;
+}
+
+.sectionHeader {
+	text-align: right;
+	font-size: 5vh;
+}
+
+.accessPrompt {
+	text-align: right;
+	margin: 0.2vh;
+	margin-right: 5vh;
+}
+
+.noClick {
+	cursor: default;
+}
+
+/*=====Fonts=====*/
+
+.plaster-regular {
+  font-family: "Plaster", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.revalia-regular {
+  font-family: "Revalia", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.electrolize-regular {
+  font-family: "Electrolize", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.electrolize-bold {
+  font-family: "Electrolize", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+
